@@ -87,16 +87,15 @@ Con 11 usuarios, cualquier split reduciría los datos de entrenamiento a un nive
 
 | Parámetro | Valor |
 |---|---|
-| `factors` | 80 |
-| `regularization` | 0.1 |
-| `iterations` | 5 |
+| `factors` | 30 |
+| `regularization` | 0.5 |
+| `iterations` | 20 |
+| `Alpha` | 10 |
 | `random_state` | 42 |
 
 ### Evaluación
 
-La evaluación fue **cualitativa**: se compararon los artistas recomendados con el historial real de cada usuario, confirmando coherencia de género musical entre ambos. Las métricas cuantitativas como Precision@K o MAP@K no son estadísticamente válidas con 11 usuarios.
-
-Los scores del modelo son bajos en términos absolutos (menores a 0.1) debido al reducido número de usuarios, lo que limita la capacidad del modelo para construir vectores de usuario robustos. Sin embargo, el ordenamiento relativo de las recomendaciones es coherente con los gustos de cada usuario.
+La evaluación fue **cualitativa y cuantitativa**: se compararon los artistas recomendados con el historial real de cada usuario, confirmando coherencia de género musical entre ambos. La métrica cuantitativas usada fue MAP@K tomando en cuenta que estadisticamente puede llegar a no ser representativa con 11 usuarios.
 
 ---
 
